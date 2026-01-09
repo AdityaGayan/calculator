@@ -1,0 +1,42 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    width: 100vw;
+}
+.container{
+    background-color: rgb(171, 231, 238);
+    height: 550px;
+    width: 600px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+.display{
+    height: 100px;
+    width: 550px;
+    background-color: white;
+    color: black;
+}
+.input{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    height: 380px;
+    width: 540px;
+    gap: 20px;
+}
+button{
+    height: 80px;
+    width: 90px;
+}
+.solve{
+    flex: 2;
+}
