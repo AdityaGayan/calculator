@@ -11,7 +11,7 @@ let divide = (a, b) => {
     if(b == 0){
         return "Math Error"
     }
-    return a/b;
+    return Math.round(a/b * 100000)/100000;
 }
 function operate(num1, num2, operator){
 
@@ -83,12 +83,17 @@ for(const button of buttons){
                 }
             }
             else if(button.textContent == '+/-'){
-                if(number1 === ''){
-                    number1 += '-';
+                if(operator === ''){
+                    if(number1 !== ''){
+                        number1 = String(-number1);
+                    }
+                } 
+                else {
+                    if(number2 !== ''){
+                        number2 = String(-number2);
+                    }
                 }
-                else if(number2 === ''){
-                    number2 += '-';
-                }
+
             }
             else if(button.textContent == '.'){
                 if(operator == ''){
